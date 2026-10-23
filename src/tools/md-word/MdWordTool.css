@@ -1,0 +1,44 @@
+.dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 32px;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+.dropzone--active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
+.drop-area {
+  position: relative;
+}
+
+.drop-area--active .textarea {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.drop-area__overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius);
+  background: rgba(13, 17, 23, 0.75);
+  color: var(--text);
+  font-size: 13px;
+  pointer-events: none;
+}
+
+.markdown-field {
+  min-height: 320px;
+}

@@ -55,6 +55,15 @@ export const TOOLS: Tool[] = [
     Component: lazy(() => import('./html-text/HtmlTextTool.tsx')),
   },
   {
+    slug: 'md-word',
+    title: 'Markdown ↔ Word',
+    description:
+      'Файл .md в документ Word и обратно: заголовки, списки и таблицы на месте, всё считается в браузере.',
+    category: 'text',
+    keywords: ['markdown', 'word', 'docx', 'md', 'ворд', 'документ', 'конвертация', 'конвертер', 'офис'],
+    Component: lazy(() => import('./md-word/MdWordTool.tsx')),
+  },
+  {
     slug: 'text-diff',
     title: 'Сравнение текста',
     description:
