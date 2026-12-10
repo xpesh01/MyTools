@@ -1,0 +1,10 @@
+.b64t-area {
+  min-height: 220px;
+  font-family: var(--mono);
+  word-break: break-all;
+}
+
+.b64t-actions {
+  display: flex;
+  gap: 6px;
+}

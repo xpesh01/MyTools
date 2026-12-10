@@ -28,6 +28,15 @@ export interface Tool {
 
 export const TOOLS: Tool[] = [
   {
+    slug: 'base64-text',
+    title: 'Base64 ↔ текст',
+    description:
+      'Текст в base64 и обратно через UTF-8: кириллица и эмодзи, URL-safe алфавит, переносы по 76 символов.',
+    category: 'encoding',
+    keywords: ['base64', 'кодирование', 'декодирование', 'encode', 'decode', 'utf-8', 'url-safe', 'строка'],
+    Component: lazy(() => import('./base64-text/Base64TextTool.tsx')),
+  },
+  {
     slug: 'base64-image',
     title: 'Base64 ↔ изображение',
     description:
